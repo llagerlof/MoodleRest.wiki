@@ -1,4 +1,4 @@
-Welcome to the MoodleRest wiki. Below you can find more usage examples.
+Below you can find more usage examples.
 
 ```php
 <?php
