@@ -12,9 +12,9 @@ $moodle_folder = 'moodle';
 $token = '8f12e614dae30735260a045313caa400';
 
 
-// Uncomment the example block you want to run. The first block is already uncommented.
+// Uncomment the example block you want to run. The first block (example A) is already uncommented.
 
-// Example 1: Two requests using the same object, returns array
+// Example A: Two requests using the same object, returns array
 
 $MoodleRest = new MoodleRest();
 $MoodleRest->setServerAddress("http://$ip/$moodle_folder/webservice/rest/server.php");
@@ -32,7 +32,7 @@ echo "result2:\n" . print_r($result2, true);
 die();
 
 
-// Example 2: Returning and printing a json
+// Example B: Returning and printing a json
 /*
 $MoodleRest = new MoodleRest();
 $MoodleRest->setServerAddress("http://$ip/$moodle_folder/webservice/rest/server.php");
@@ -47,7 +47,7 @@ die();
 */
 
 
-// Example 3: Returning a xml using method chaining
+// Example C: Returning a xml using method chaining
 /*
 $xml =
     (new MoodleRest())->setServerAddress("http://$ip/$moodle_folder/webservice/rest/server.php")->
